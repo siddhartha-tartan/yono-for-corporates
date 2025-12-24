@@ -95,7 +95,7 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
   ];
 
   // Repeat the employees to show a long list (70+ employees)
-  const banks = ['Kotak811', 'ICICI Bank', 'State Bank of India', 'Axis Bank', 'Kotak Mahindra Bank'];
+  const banks = ['State Bank of India', 'ICICI Bank', 'HDFC Bank', 'Axis Bank', 'Yes Bank'];
   const baseWithSalaryAccounts = baseEmployees.map((emp, idx) => ({
     ...emp,
     salaryAccountBank: banks[idx % banks.length],
@@ -108,18 +108,18 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
   const employeeDetails: Record<string, any> = {
     'EMP001': {
       products: [
-        { id: 'P1', name: 'Platinum Credit Card', type: 'Credit Card', status: 'Active', detail: '₹5L limit', since: 'Jan 2023' },
-        { id: 'P2', name: 'Personal Loan', type: 'Loan', status: 'Active', detail: '₹8L • ₹18,450/mo', since: 'Mar 2023' },
-        { id: 'P3', name: 'Health Insurance', type: 'Insurance', status: 'Active', detail: '₹10L coverage', since: 'Jan 2022' },
+        { id: 'P1', name: 'SBI Card SimplySAVE', type: 'Credit Card', status: 'Active', detail: '₹3L limit', since: 'Jan 2023' },
+        { id: 'P2', name: 'SBI Personal Loan (YONO)', type: 'Loan', status: 'Active', detail: '₹8L • ₹18,450/mo', since: 'Mar 2023' },
+        { id: 'P3', name: 'SBI General Health Insurance', type: 'Insurance', status: 'Active', detail: '₹10L coverage', since: 'Jan 2022' },
       ],
       applications: [
-        { id: 'A1', product: 'Home Loan', amount: '₹35L', appliedOn: '2 days ago', status: 'Under Review', stage: 'Document Verification' },
-        { id: 'A2', product: 'Investment Plan', amount: '₹2L', appliedOn: '1 week ago', status: 'Approved', stage: 'Completed' },
+        { id: 'A1', product: 'SBI Home Loan', amount: '₹35L', appliedOn: '2 days ago', status: 'Under Review', stage: 'Document Verification' },
+        { id: 'A2', product: 'SBI Mutual Fund SIP', amount: '₹2L', appliedOn: '1 week ago', status: 'Approved', stage: 'Completed' },
       ],
       approvals: [
-        { id: 'AP1', product: 'Platinum Credit Card', date: 'Jan 15, 2023', decision: 'Approved', detail: '₹5L limit' },
-        { id: 'AP2', product: 'Personal Loan', date: 'Mar 10, 2023', decision: 'Approved', detail: '₹8L' },
-        { id: 'AP3', product: 'Gold Credit Card', date: 'Dec 20, 2022', decision: 'Rejected', detail: 'Credit score below threshold' },
+        { id: 'AP1', product: 'SBI Card SimplySAVE', date: 'Jan 15, 2023', decision: 'Approved', detail: '₹3L limit' },
+        { id: 'AP2', product: 'SBI Personal Loan (YONO)', date: 'Mar 10, 2023', decision: 'Approved', detail: '₹8L' },
+        { id: 'AP3', product: 'SBI Card PRIME', date: 'Dec 20, 2022', decision: 'Rejected', detail: 'Eligibility criteria not met' },
       ],
     },
   };
@@ -138,43 +138,43 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
   }>>([
     { 
       id: 'R1',
-      name: 'Kotak 811 Salary Account',
+      name: 'SBI Salary Package Account',
       type: 'Account',
       tier: 'Salary Program',
       icon: '🏦',
       gradient: 'from-primary to-primary/80',
       eligible: 1247,
       approvalRate: 96, 
-      criteria: ['Corporate employee', 'Salary credit via Kotak 811', 'KYC completed'], 
+      criteria: ['Corporate employee', 'Salary credit via SBI', 'KYC completed'], 
       benefits: ['Zero-balance salary account', 'Virtual debit card & UPI', 'Exclusive corporate offers'] 
     },
     { 
       id: 'R2',
-      name: 'Kotak 811 Personal Loan',
+      name: 'SBI Personal Loan (YONO)',
       type: 'Loan',
       tier: 'Preferred',
       icon: '💰',
       gradient: 'from-green-500 to-emerald-600',
       eligible: 892,
       approvalRate: 87,
-      criteria: ['Active Kotak 811 salary account', 'Salary ≥ ₹3L', 'Credit Score ≥ 650'],
+      criteria: ['Active SBI salary account', 'Salary ≥ ₹3L', 'Eligibility check'],
       benefits: ['Preferential interest rates', 'Quick, paperless journey', 'Tenure 12–60 months'] 
     },
     { 
       id: 'R3',
-      name: '811 Super Credit Card',
+      name: 'SBI Card SimplySAVE',
       type: 'Credit Card',
       tier: 'Corporate Program',
       icon: '💳',
       gradient: 'from-yellow-500 to-orange-500',
       eligible: 567,
       approvalRate: 92,
-      criteria: ['Salary ≥ ₹5L', 'Kotak 811 salary credit', 'Minimum 6 months vintage'],
-      benefits: ['Cashback & travel rewards', 'Simplified KYC for employees', 'Auto-debit from salary account'] 
+      criteria: ['Salaried employees', 'Minimum vintage', 'Eligibility check'],
+      benefits: ['Reward points on everyday spends', 'Fuel surcharge waiver', 'Autopay via salary account'] 
     },
     { 
       id: 'R4',
-      name: 'Kotak 811 Health',
+      name: 'SBI General Health Insurance',
       type: 'Insurance',
       tier: 'Benefits',
       icon: '🛡️',
@@ -182,7 +182,7 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
       eligible: 420,
       approvalRate: 90,
       criteria: ['Eligible for allowances', 'Corporate approval', 'Active employment'],
-      benefits: ['Health and accident cover', 'Linked to Kotak accounts', 'Real-time tracking for employees'] 
+      benefits: ['Health cover options', 'Cashless network (where applicable)', 'Real-time tracking for employees'] 
     },
   ]);
   const [isAddingProduct, setIsAddingProduct] = useState(false);
@@ -190,7 +190,7 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
   const [editingProductId, setEditingProductId] = useState<string | null>(null);
   const [editForm, setEditForm] = useState<{ criteria: string[]; benefits: string[] }>({ criteria: [], benefits: [] });
   const [statusByEmpId, setStatusByEmpId] = useState<Record<string, string>>({});
-  const generateSignupLink = (empId: string) => `https://kotak811.com/salary-account?emp=${empId}`;
+  const generateSignupLink = (empId: string) => `https://yonobusiness.sbi.bank.in/?emp=${empId}`;
   const markStatus = (empId: string, status: string) => {
     setStatusByEmpId(prev => ({ ...prev, [empId]: status }));
   };
@@ -345,7 +345,7 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
             <div className="relative z-10">
               <div className="mb-6 flex items-center justify-between gap-4">
                 <div>
-                  <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">Kotak811 for Corporates</h2>
+                  <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">SBI YONO for Corporates</h2>
                   <p className="text-gray-600 dark:text-gray-400">{corporates.length} active corporate partnerships</p>
                 </div>
                 <Button
@@ -778,10 +778,10 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
                         </td>
                         <td className="px-6 py-4 whitespace-nowrap">
                           <div className="flex items-center gap-2">
-                            <span className={`text-sm ${emp.salaryAccountBank === 'Kotak811' ? 'text-green-700 dark:text-green-400 font-semibold' : 'text-gray-900 dark:text-white'}`}>
+                            <span className={`text-sm ${emp.salaryAccountBank === 'State Bank of India' ? 'text-green-700 dark:text-green-400 font-semibold' : 'text-gray-900 dark:text-white'}`}>
                               {emp.salaryAccountBank}
                             </span>
-                            {emp.salaryAccountBank === 'Kotak811' ? null : statusByEmpId[emp.id] ? (
+                            {emp.salaryAccountBank === 'State Bank of India' ? null : statusByEmpId[emp.id] ? (
                               <Badge className="bg-gray-100 text-gray-600 border border-gray-200 dark:bg-gray-800/40 dark:text-gray-300 dark:border-gray-700 opacity-80 text-[10px] font-medium">
                                 {statusByEmpId[emp.id]}
                               </Badge>
@@ -901,10 +901,10 @@ export const CRMContent: React.FC<CRMContentProps> = ({ activeTab, onTabChange }
                           </td>
                           <td className="px-6 py-4 whitespace-nowrap">
                             <div className="flex items-center gap-2">
-                            <span className={`text-sm ${emp.salaryAccountBank === 'Kotak811' ? 'text-green-700 dark:text-green-400 font-semibold' : 'text-gray-900 dark:text-white'}`}>
+                            <span className={`text-sm ${emp.salaryAccountBank === 'State Bank of India' ? 'text-green-700 dark:text-green-400 font-semibold' : 'text-gray-900 dark:text-white'}`}>
                                 {emp.salaryAccountBank}
                               </span>
-                            {emp.salaryAccountBank === 'Kotak811' ? null : statusByEmpId[emp.id] ? (
+                            {emp.salaryAccountBank === 'State Bank of India' ? null : statusByEmpId[emp.id] ? (
                                 <Badge className="bg-gray-100 text-gray-600 border border-gray-200 dark:bg-gray-800/40 dark:text-gray-300 dark:border-gray-700 opacity-80 text-[10px] font-medium">
                                   {statusByEmpId[emp.id]}
                                 </Badge>

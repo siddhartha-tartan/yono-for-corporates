@@ -95,11 +95,11 @@ export const HRContent: React.FC<HRContentProps> = ({ activeTab, onTabChange }) 
       const joiningDate = new Date(2015 + Math.floor(Math.random() * 9), Math.floor(Math.random() * 12), Math.floor(Math.random() * 28) + 1);
       
       const activeProductsList = [
-        products >= 1 ? 'Kotak 811 Salary Account' : null,
-        products >= 2 ? 'Kotak 811 Debit Card' : null,
-        products >= 3 ? 'Kotak 811 Personal Loan' : null,
-        products >= 4 ? '811 Super Credit Card' : null,
-        products >= 5 ? 'Kotak 811 Health' : null,
+        products >= 1 ? 'SBI Salary Package Account' : null,
+        products >= 2 ? 'SBI Debit Card' : null,
+        products >= 3 ? 'SBI Personal Loan (YONO)' : null,
+        products >= 4 ? 'SBI Card SimplySAVE' : null,
+        products >= 5 ? 'SBI General Health Insurance' : null,
       ].filter(Boolean);
       
       employees.push({
@@ -132,38 +132,38 @@ export const HRContent: React.FC<HRContentProps> = ({ activeTab, onTabChange }) 
   const [benefits, setBenefits] = useState([
     {
       id: 1,
-      name: 'Kotak 811 Salary Account',
+      name: 'SBI Salary Package Account',
       description: 'Zero-balance digital salary account with full mobile banking.',
       category: 'Accounts',
       enabled: true,
-      eligibility: 'Kotak 811 salary credit for 3 months',
+      eligibility: 'Salary credit via SBI (corporate program)',
       utilizationRate: 62,
       totalUsers: 780
     },
     {
       id: 2,
-      name: 'Kotak 811 Personal Loan',
+      name: 'SBI Personal Loan (YONO)',
       description: 'Instant, paperless personal loan for salaried employees.',
       category: 'Loans',
       enabled: true,
-      eligibility: 'Active Kotak 811 salary account',
+      eligibility: 'Active SBI salary account + eligibility check',
       utilizationRate: 45,
       totalUsers: 562
     },
     {
       id: 3,
-      name: '811 Super Credit Card',
-      description: 'Lifetime-free secured credit card to build credit.',
+      name: 'SBI Card SimplySAVE',
+      description: 'Everyday rewards on dining, groceries & departmental stores.',
       category: 'Cards',
       enabled: true,
-      eligibility: 'Kotak 811 salary credit and minimum vintage',
+      eligibility: 'Salaried employees with minimum vintage & eligibility',
       utilizationRate: 68,
       totalUsers: 847
     },
     {
       id: 4,
-      name: 'Kotak 811 Health',
-      description: 'Health and accident cover linked to Kotak accounts.',
+      name: 'SBI General Health Insurance',
+      description: 'Health cover for employees and families with easy renewal & claims tracking.',
       category: 'Benefits',
       enabled: true,
       eligibility: 'All full-time employees',
@@ -172,8 +172,8 @@ export const HRContent: React.FC<HRContentProps> = ({ activeTab, onTabChange }) 
     },
     {
       id: 5,
-      name: 'Kotak Wealth Advisory',
-      description: 'Investment plans, SIPs, and goal-based advisory.',
+      name: 'SBI Mutual Fund SIP',
+      description: 'Goal-based SIPs and mutual fund investing with portfolio tracking.',
       category: 'Wealth',
       enabled: true,
       eligibility: 'Employees eligible for reimbursements',
@@ -182,7 +182,7 @@ export const HRContent: React.FC<HRContentProps> = ({ activeTab, onTabChange }) 
     },
     {
       id: 6,
-      name: 'Kotak 811 Debit Card',
+      name: 'SBI Debit Card',
       description: 'Virtual + physical card for daily spends.',
       category: 'Cards',
       enabled: false,
@@ -736,11 +736,11 @@ export const HRContent: React.FC<HRContentProps> = ({ activeTab, onTabChange }) 
                </div>
                <div className="space-y-4">
                  {[
-                   { name: 'Kotak 811 Salary Account', value: 62, employees: 780, color: 'bg-blue-500' },
-                   { name: '811 Super Credit Card', value: 68, employees: 847, color: 'bg-purple-500' },
-                   { name: 'Kotak 811 Personal Loan', value: 45, employees: 562, color: 'bg-emerald-500' },
-                   { name: 'Kotak 811 Health', value: 89, employees: 1109, color: 'bg-orange-500' },
-                   { name: 'Kotak Wealth Advisory', value: 34, employees: 424, color: 'bg-pink-500' },
+                  { name: 'SBI Salary Package Account', value: 62, employees: 780, color: 'bg-blue-500' },
+                  { name: 'SBI Card SimplySAVE', value: 68, employees: 847, color: 'bg-purple-500' },
+                  { name: 'SBI Personal Loan (YONO)', value: 45, employees: 562, color: 'bg-emerald-500' },
+                  { name: 'SBI General Health Insurance', value: 89, employees: 1109, color: 'bg-orange-500' },
+                  { name: 'SBI Mutual Fund SIP', value: 34, employees: 424, color: 'bg-pink-500' },
                  ].map((item, idx) => (
                    <div key={idx}>
                      <div className="flex items-center justify-between text-sm mb-2">
@@ -766,8 +766,8 @@ export const HRContent: React.FC<HRContentProps> = ({ activeTab, onTabChange }) 
               <div className="space-y-3">
                {[
                  { action: '15 new employees onboarded', time: '2h ago', icon: Users },
-                 { action: 'Kotak 811 salary account opened for Rajesh K.', time: '5h ago', icon: Building2 },
-                 { action: 'Kotak Life benefit plan renewed for ACME Corp', time: '1d ago', icon: CreditCard },
+                 { action: 'SBI salary package account opened for Rajesh K.', time: '5h ago', icon: Building2 },
+                 { action: 'SBI Life benefit plan renewed for ACME Corp', time: '1d ago', icon: CreditCard },
                  { action: 'HRMS data synced successfully', time: '2d ago', icon: BarChart3 },
                ].map((activity, idx) => {
                  const Icon = activity.icon;

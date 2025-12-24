@@ -38,7 +38,7 @@ export const AIAgentSidebar: React.FC<AIAgentSidebarProps> = ({ userName, salary
           '📊 Health score detected: 78/100 (Good)',
           '💰 Annual income verified: ₹8.5L',
           '📅 Employment tenure: 3.5 years',
-          '🏦 Checking Kotak811 rate database...',
+          '🏦 Checking SBI rate database...',
           '🎯 Cross-referencing with employee benefits...',
           '✨ Calculating personalized rate...'
         ],
@@ -119,7 +119,7 @@ export const AIAgentSidebar: React.FC<AIAgentSidebarProps> = ({ userName, salary
           '📊 Analyzing current market conditions...',
           '🎯 Assessing your risk profile: Moderate',
           '💹 Comparing FD vs Debt Funds vs Liquid Funds...',
-          '🏦 Kotak811 FD rate: 7.5% p.a.',
+          '🏦 SBI FD rate: 7.5% p.a.',
           '📈 Debt funds: 6-8% returns',
           '💰 Factoring in liquidity needs...',
           '✅ Best option identified'

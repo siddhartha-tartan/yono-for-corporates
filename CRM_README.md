@@ -1,12 +1,12 @@
-# Kotak811 for Corporates - Relationship Manager Dashboard
+# SBI YONO for Corporates - Relationship Manager Dashboard
 
 ## Overview
-Kotak811 for Corporates is a comprehensive module designed for Relationship Managers to manage corporate clients, configure product eligibility rules, and gain insights through AI-powered analytics.
+SBI YONO for Corporates is a comprehensive module designed for Relationship Managers to manage corporate clients, configure product eligibility rules, and gain insights through AI-powered analytics.
 
-## Accessing Kotak811 for Corporates
+## Accessing SBI YONO for Corporates
 Navigate to: **`/#crm`**
 
-Kotak811 for Corporates is a separate, independent module with its own authentication (auto-authenticated for demo purposes).
+SBI YONO for Corporates is a separate, independent module with its own authentication (auto-authenticated for demo purposes).
 
 ## Features
 
@@ -242,7 +242,7 @@ Each query returns intelligent insights such as:
 ## Design Philosophy
 
 ### Independent Module
-Kotak811 for Corporates is completely independent from:
+SBI YONO for Corporates is completely independent from:
 - Employee Dashboard
 - HR Portal
 - Agent interfaces
@@ -399,7 +399,7 @@ const [isAnalyzing, setIsAnalyzing] = useState(false);
 
 ## Support & Contact
 
-For technical issues or feature requests regarding Kotak811 for Corporates:
+For technical issues or feature requests regarding SBI YONO for Corporates:
 - Refer to the main project documentation
 - Contact development team
 - Submit feature requests through project management system

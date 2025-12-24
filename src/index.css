@@ -14,7 +14,13 @@
     font-family: 'Plus Jakarta Sans', sans-serif;
   }
   :root {
-    /* Kotak811 Theme – built around #3857ff (primary) and #ff0049 (accent) */
+    /* SBI YONO / yono Business theme – built around #c62052 (magenta) and #280071 (deep purple) */
+    --brand-from: #c62052;
+    --brand-to: #280071;
+    --brand-from-rgb: 198 32 82;
+    --brand-to-rgb: 40 0 113;
+    --brand-gradient: linear-gradient(64.89deg, var(--brand-from) 9.33%, var(--brand-to) 83.6%);
+
     --background: 210 20% 98%;
     --foreground: 215 25% 15%;
 
@@ -24,36 +30,36 @@
     --popover: 0 0% 100%;
     --popover-foreground: 215 25% 15%;
 
-    /* Primary brand blue: #3857ff */
-    --primary: 231 100% 61%;
+    /* Primary brand (deep purple): #280071 */
+    --primary: 261 100% 22%;
     --primary-foreground: 0 0% 100%;
 
-    /* Soft blue secondary surfaces (stay light) */
-    --secondary: 231 100% 96%;
-    --secondary-foreground: 231 100% 30%;
+    /* Soft secondary surfaces */
+    --secondary: 261 100% 96%;
+    --secondary-foreground: 261 60% 22%;
 
     --muted: 210 25% 95%;
     --muted-foreground: 215 15% 45%;
 
-    /* Subtle accent tint based on #ff0049, still light for backgrounds */
-    --accent: 343 100% 96%;
-    --accent-foreground: 343 100% 50%; /* exact #ff0049 */
+    /* Accent tint based on brand magenta (#c62052) */
+    --accent: 342 72% 96%;
+    --accent-foreground: 342 72% 45%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
     --border: 210 20% 90%;
     --input: 210 20% 90%;
-    --ring: 231 100% 61%;
+    --ring: 342 72% 45%;
 
-    /* Chart palette using brand blue + accent red */
-    --chart-1: 231 100% 61%; /* primary */
-    --chart-2: 231 100% 50%;
-    --chart-3: 343 100% 50%; /* accent */
-    --chart-4: 343 100% 60%;
-    --chart-5: 343 100% 70%;
+    /* Chart palette using brand purple + magenta */
+    --chart-1: 261 100% 22%; /* primary */
+    --chart-2: 261 100% 40%;
+    --chart-3: 342 72% 45%; /* accent */
+    --chart-4: 342 72% 55%;
+    --chart-5: 342 72% 65%;
 
-    --radius: 0.75rem
+    --radius: 0.75rem;
   }
   .dark {
     --background: 215 30% 8%;
@@ -65,25 +71,25 @@
     --popover: 215 25% 12%;
     --popover-foreground: 210 20% 98%;
 
-    /* Kotak811 in Dark Mode – brighter blue on dark */
-    --primary: 231 100% 70%;
-    --primary-foreground: 215 30% 8%;
+    /* Brand-forward primary in Dark Mode */
+    --primary: 261 100% 70%;
+    --primary-foreground: 261 100% 10%;
 
-    --secondary: 215 25% 18%;
+    --secondary: 261 25% 18%;
     --secondary-foreground: 210 20% 98%;
 
     --muted: 215 25% 18%;
     --muted-foreground: 210 15% 65%;
 
-    --accent: 215 25% 18%;
-    --accent-foreground: 205 95% 55%;
+    --accent: 261 30% 18%;
+    --accent-foreground: 342 72% 60%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
 
     --border: 215 25% 20%;
     --input: 215 25% 20%;
-    --ring: 205 95% 55%;
+    --ring: 342 72% 60%;
 
     --chart-1: 205 95% 55%;
     --chart-2: 200 85% 60%;

@@ -18,39 +18,39 @@ export const Orders: React.FC<OrdersProps> = ({ onLogout, onNavigate }) => {
     {
       id: 1,
       type: 'Credit Card',
-      name: '811 Super Credit Card',
+      name: 'SBI Card SimplySAVE',
       icon: '💳',
       activatedDate: '12 Aug 2024',
       details: [
         { label: 'Card Number', value: '**** **** **** 4567' },
-        { label: 'Credit Limit', value: '₹5,00,000' },
+        { label: 'Credit Limit', value: '₹3,00,000' },
         { label: 'Outstanding', value: '₹32,450' },
-        { label: 'Available Limit', value: '₹4,67,550' },
+        { label: 'Available Limit', value: '₹2,67,550' },
       ],
       actions: ['View Statement', 'Pay Bill', 'Manage Card']
     },
     {
       id: 2,
       type: 'Insurance',
-      name: 'Kotak 811 Health',
+      name: 'SBI General Health Insurance',
       icon: '🏥',
       activatedDate: '28 Sep 2024',
       details: [
-        { label: 'Policy Number', value: 'TRV2024092801' },
+        { label: 'Policy Number', value: 'SBIG2024092801' },
         { label: 'Coverage', value: '₹10,00,000' },
         { label: 'Valid Until', value: '28 Oct 2024' },
-        { label: 'Type', value: 'Health & Accident' },
+        { label: 'Type', value: 'Health' },
       ],
       actions: ['Download Policy', 'Claim Status', 'Extend Coverage']
     },
     {
       id: 3,
       type: 'Wealth',
-      name: 'Kotak Wealth Advisory',
+      name: 'SBI Mutual Fund SIP',
       icon: '💎',
       activatedDate: '01 Apr 2024',
       details: [
-        { label: 'Ref Number', value: 'FD240401789' },
+        { label: 'Folio', value: 'MF240401789' },
         { label: 'Portfolio', value: '₹1,50,000' },
         { label: 'Returns', value: '12.5% p.a.' },
         { label: 'Goal', value: 'Retirement' },
@@ -64,7 +64,7 @@ export const Orders: React.FC<OrdersProps> = ({ onLogout, onNavigate }) => {
     {
       id: 1,
       type: 'Personal Loan',
-      name: 'Kotak 811 Personal Loan Application',
+      name: 'SBI Pre‑Approved Personal Loan (YONO)',
       icon: '💰',
       appliedDate: '15 Sep 2024',
       status: 'Under Review',
@@ -98,7 +98,7 @@ export const Orders: React.FC<OrdersProps> = ({ onLogout, onNavigate }) => {
     {
       id: 3,
       type: 'Car Loan',
-      name: '₹8L Car Loan Pre-approval',
+      name: 'SBI Auto Loan Pre‑approval (₹8L)',
       icon: '🚗',
       appliedDate: '05 Sep 2024',
       status: 'Rejected',

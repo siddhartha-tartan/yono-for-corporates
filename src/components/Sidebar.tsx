@@ -168,18 +168,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
         {/* Platform Brand */}
         <div className="flex items-center space-x-3 group cursor-pointer">
           <div className="relative">
-            {/* Logo - single accent color #ff0049 */}
-            <div className="w-9 h-9 bg-[#ff0049] rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg shadow-[#ff0049]/40 transition-all duration-300 group-hover:shadow-[#ff0049]/60 group-hover:scale-105">
+            {/* Logo - SBI YONO / yono Business brand gradient */}
+            <div className="w-9 h-9 bg-[linear-gradient(64.89deg,_var(--brand-from)_9.33%,_var(--brand-to)_83.6%)] rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg shadow-[rgb(var(--brand-to-rgb)/0.35)] transition-all duration-300 group-hover:shadow-[rgb(var(--brand-to-rgb)/0.55)] group-hover:scale-105">
               <svg className="w-5 h-5 text-white transition-transform duration-300 group-hover:rotate-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
               </svg>
             </div>
             {/* Animated ring on hover */}
-            <div className="absolute inset-0 rounded-xl border-2 border-[#ff0049]/0 group-hover:border-[#ff0049]/30 transition-all duration-300 group-hover:scale-110"></div>
+            <div className="absolute inset-0 rounded-xl border-2 border-transparent group-hover:border-[rgb(var(--brand-from-rgb)/0.30)] transition-all duration-300 group-hover:scale-110"></div>
           </div>
           <div className="flex-1 min-w-0">
             <h1 className="text-xs font-bold bg-gradient-to-r from-gray-900 to-gray-700 dark:from-white dark:to-gray-300 bg-clip-text text-transparent leading-tight transition-all duration-300">
-              {currentRole === 'crm' ? 'Kotak811 for Corporates' : 'Kotak811 for enterprises'}
+              {currentRole === 'crm' ? 'SBI YONO for Corporates' : 'SBI YONO for Enterprises'}
             </h1>
             {currentRole !== 'crm' && (
               <p className="text-[11px] text-gray-500 dark:text-gray-400 truncate mt-0.5 transition-colors duration-200 group-hover:text-gray-600 dark:group-hover:text-gray-300">

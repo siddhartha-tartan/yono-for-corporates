@@ -1,5 +1,12 @@
-/* AskDonna design tokens (light/dark). Colors in HSL components. */
+/* SBI YONO / yono Business design tokens (light/dark). Colors in HSL components. */
 :root {
+  /* Brand (SBI YONO / yono Business) */
+  --brand-from: #c62052;
+  --brand-to: #280071;
+  --brand-from-rgb: 198 32 82;
+  --brand-to-rgb: 40 0 113;
+  --brand-gradient: linear-gradient(64.89deg, var(--brand-from) 9.33%, var(--brand-to) 83.6%);
+
   --background: 0 0% 100%;
   --foreground: 222.2 84% 4.9%;
 
@@ -9,31 +16,31 @@
   --popover: 0 0% 100%;
   --popover-foreground: 222.2 84% 4.9%;
 
-  /* Primary brand blue: #3857ff */
-  --primary: 231 100% 61%;
+  /* Primary brand (deep purple): #280071 */
+  --primary: 261 100% 22%;
   --primary-foreground: 0 0% 100%;
 
-  /* Soft blue secondary surfaces (light) */
-  --secondary: 231 100% 96%;
-  --secondary-foreground: 231 100% 30%;
+  /* Soft secondary surfaces (light) */
+  --secondary: 261 100% 96%;
+  --secondary-foreground: 261 60% 22%;
 
   --muted: 210 40% 96.1%;
   --muted-foreground: 215.4 16.3% 46.9%;
 
-  /* Subtle accent tint based on #ff0049 */
-  --accent: 343 100% 96%;
-  --accent-foreground: 343 100% 50%; /* exact #ff0049 */
+  /* Accent tint based on brand magenta (#c62052) */
+  --accent: 342 72% 96%;
+  --accent-foreground: 342 72% 45%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
 
   --border: 214.3 31.8% 91.4%;
   --input: 214.3 31.8% 91.4%;
-  --ring: 222.2 84% 4.9%;
+  --ring: 342 72% 45%;
 
   --radius: 0.5rem;
 
-  --gradient-primary: radial-gradient(117.855% 100% at 50.2146% 100%, rgb(110, 154, 255) 0%, rgb(53, 87, 255) 100%);
+  --gradient-primary: var(--brand-gradient);
   --shadow-primary: rgba(0, 38, 128, 0.01) 0px 113px 32px 0px, rgba(0, 38, 128, 0.04) 0px 72px 29px 0px, rgba(0, 38, 128, 0.15) 0px 41px 24px 0px, rgba(0, 38, 128, 0.26) 0px 18px 18px 0px, rgba(0, 38, 128, 0.29) 0px 5px 10px 0px;
 
   --sidebar-background: 0 0% 98%;
@@ -62,24 +69,25 @@
   --popover: 222.2 84% 4.9%;
   --popover-foreground: 210 40% 98%;
 
-  --primary: 210 40% 98%;
-  --primary-foreground: 222.2 47.4% 11.2%;
+  /* Brand-forward primary in dark mode (brighter purple for readability) */
+  --primary: 261 100% 70%;
+  --primary-foreground: 261 100% 10%;
 
-  --secondary: 217.2 32.6% 17.5%;
+  --secondary: 261 25% 18%;
   --secondary-foreground: 210 40% 98%;
 
   --muted: 217.2 32.6% 17.5%;
   --muted-foreground: 215 20.2% 65.1%;
 
-  --accent: 217.2 32.6% 17.5%;
-  --accent-foreground: 210 40% 98%;
+  --accent: 261 30% 18%;
+  --accent-foreground: 342 72% 60%;
 
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 210 40% 98%;
 
   --border: 217.2 32.6% 17.5%;
   --input: 217.2 32.6% 17.5%;
-  --ring: 212.7 26.8% 83.9%;
+  --ring: 342 72% 60%;
 
   --sidebar-background: 240 5.9% 10%;
   --sidebar-foreground: 240 4.8% 95.9%;

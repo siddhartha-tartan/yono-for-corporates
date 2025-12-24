@@ -29,7 +29,7 @@ export function Links() {
       icon: "👥",
     },
     {
-      title: "Kotak811 for Corporates",
+      title: "SBI YONO for Corporates",
       description: "Corporate relationship console for RMs and sales teams",
       hash: "#crm",
       icon: "💼",
@@ -54,7 +54,7 @@ export function Links() {
           {links.map((link) => (
             <Card
               key={link.hash}
-              className="p-6 hover:shadow-xl transition-all duration-300 hover:scale-105 cursor-pointer border-2 hover:border-blue-400"
+              className="p-6 hover:shadow-xl transition-all duration-300 hover:scale-105 cursor-pointer border-2 hover:border-[var(--brand-from)]"
               onClick={() => (window.location.hash = link.hash.slice(1))}
             >
               <div className="flex flex-col items-center text-center space-y-4">

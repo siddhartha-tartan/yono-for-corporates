@@ -7,7 +7,7 @@ export const PreApprovedOffers: React.FC = () => {
     {
       id: 1,
       type: 'Salary Account',
-      title: 'Kotak 811 Salary Account',
+      title: 'SBI Salary Package Account (via YONO)',
       subtitle: 'Zero-balance digital salary account with full mobile banking.',
       amount: '₹0 minimum balance',
       features: [
@@ -23,11 +23,11 @@ export const PreApprovedOffers: React.FC = () => {
     {
       id: 2,
       type: 'Personal Loan',
-      title: 'Kotak 811 Personal Loan',
+      title: 'SBI Pre‑Approved Personal Loan (YONO)',
       subtitle: 'Instant, paperless personal loan for salaried employees.',
       amount: 'Up to ₹15L',
       features: [
-        'Preferential rates for Kotak 811 salary credit',
+        'Preferential rates for salary customers',
         '100% digital journey with minimal documents',
         'Flexible tenure up to 5 years'
       ],
@@ -39,17 +39,17 @@ export const PreApprovedOffers: React.FC = () => {
     {
       id: 3,
       type: 'Credit Card',
-      title: '811 Super Credit Card',
-      subtitle: 'Lifetime-free secured credit card to build credit.',
-      amount: 'FD-backed',
+      title: 'SBI Card SimplySAVE',
+      subtitle: 'Everyday rewards on dining, groceries & departmental stores.',
+      amount: 'Up to ₹5L limit',
       features: [
-        'Simplified documentation for salary employees',
-        'Cashback, travel & fuel benefits',
-        'Corporate offers on spends & EMI conversions'
+        'Reward points on everyday spends',
+        'Fuel surcharge waiver & dining offers',
+        'Card controls and statements via app'
       ],
-      badge: 'Credit Builder',
+      badge: 'Pre-approved',
       badgeColor: 'bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary',
-      Icon: Home,
+      Icon: CreditCard,
       expiresIn: '10 days'
     },
   ];
@@ -97,7 +97,7 @@ export const PreApprovedOffers: React.FC = () => {
                    <p className="text-lg font-bold text-gray-900 dark:text-white">{offer.amount}</p>
                  </div>
                </div>
-               <Button className="w-full bg-[#222222] dark:bg-white text-white dark:text-gray-900 hover:bg-black dark:hover:bg-gray-200 transition-colors">
+               <Button className="w-full">
                  Apply Now
                </Button>
             </div>

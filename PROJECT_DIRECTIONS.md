@@ -2,7 +2,7 @@
 
 ## 🎯 Project Overview
 
-An **AI-centric, corporate-branded unified digital hub** where employees can access banking and financial services seamlessly within their work ecosystem. Built for Kotak811 + Tartan partnership.
+An **AI-centric, corporate-branded unified digital hub** where employees can access banking and financial services seamlessly within their work ecosystem. Built for SBI YONO + Tartan partnership.
 
 ## 🏗️ Architecture & Design Philosophy
 
@@ -16,14 +16,14 @@ An **AI-centric, corporate-branded unified digital hub** where employees can acc
 - **Frontend**: React + TypeScript
 - **Styling**: Tailwind CSS + shadcn/ui components
 - **Font**: Plus Jakarta Sans
-- **Color Scheme**: Kotak811 theme
+- **Color Scheme**: SBI YONO theme
 - **State Management**: React hooks
 - **Build Tool**: Vite
 
 ## 📐 Current Layout Structure
 
 ### 1. Login Page (`/src/components/Login.tsx`)
-- **Left (60%)**: Geographic illustration with Kotak811 branding
+- **Left (60%)**: Geographic illustration with SBI YONO branding
 - **Right (40%)**: Mobile OTP login
   - Step 1: Phone number input (auto-focused)
   - Step 2: OTP verification (auto-focused)
@@ -46,7 +46,7 @@ An **AI-centric, corporate-branded unified digital hub** where employees can acc
   - Agentic thinking visualization
 
 #### Header
-- Kotak811 branding
+- SBI YONO branding
 - Navigation: Dashboard | My Orders
 - User dropdown menu (Profile, Settings, Logout)
 
@@ -180,11 +180,12 @@ Employee's financial products and applications overview.
 
 ## 🎨 Design System
 
-### Colors (Kotak811 Theme)
+### Colors (SBI YONO Theme)
 ```css
---primary: 231 100% 61%;     /* Primary brand blue (#3857ff) */
---secondary: 231 100% 96%;   /* Soft blue surfaces */
---accent: 343 100% 96%;      /* Subtle accent tint from #ff0049 */
+--brand-from: #c62052;       /* Magenta */
+--brand-to: #280071;         /* Deep purple */
+--primary: 261 100% 22%;     /* Primary brand purple */
+--accent: 342 72% 96%;       /* Light magenta tint */
 ```
 
 ### Spacing
@@ -351,7 +352,7 @@ src/
 
 ## 📞 Support & Contact
 
-- **Kotak811**: Primary banking partner
+- **SBI**: Primary banking partner
 - **Tartan**: Technology platform provider
 - **Company HR**: Employee benefits coordination
 

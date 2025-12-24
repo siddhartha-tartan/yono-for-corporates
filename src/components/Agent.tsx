@@ -361,8 +361,8 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
       text: `Your salary account is pre-verified for instant disbursal:`,
       data: {
         fields: [
-          { label: 'Account', value: 'Kotak811 Salary Account (pre-verified)', verified: true },
-          { label: 'IFSC', value: 'KKBK0000001', verified: true }
+          { label: 'Account', value: 'SBI Salary Package Account (pre-verified)', verified: true },
+          { label: 'IFSC', value: 'SBIN0000001', verified: true }
         ]
       },
       actions: [
@@ -392,7 +392,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         title: 'Set up eNACH (Auto-debit for EMI)',
         subtitle: 'Avoid missed EMIs by setting up auto-debit mandate',
         items: [
-          { label: 'Recommended', value: 'Kotak811 Salary Account eNACH' },
+          { label: 'Recommended', value: 'SBI Salary Account eNACH' },
           { label: 'Alternative', value: 'UPI eMandate' }
         ]
       },
@@ -433,7 +433,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         fields: [
           { label: 'Selected Plan', value: selectedLoanOption || '—', verified: true },
           { label: 'eNACH Method', value: method === 'account' ? 'Salary Account eNACH' : 'UPI eMandate', verified: true },
-          { label: 'Disbursal Account', value: 'Kotak811 Salary Account', verified: true }
+          { label: 'Disbursal Account', value: 'SBI Salary Package Account', verified: true }
         ],
         action: 'confirm-pl-submit'
       },
@@ -516,8 +516,8 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         text: 'Confirm your disbursal account:',
         data: {
           fields: [
-            { label: 'Account', value: 'Kotak811 Salary Account (pre-verified)', verified: true },
-            { label: 'IFSC', value: 'KKBK0000001', verified: true }
+            { label: 'Account', value: 'SBI Salary Package Account (pre-verified)', verified: true },
+            { label: 'IFSC', value: 'SBIN0000001', verified: true }
           ]
         },
         actions: [
@@ -985,7 +985,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         applicationNumber: 'CC' + Date.now().toString().slice(-8),
         details: [
           'Status: Under Review',
-          'Card: Kotak811 Royale Signature',
+          'Card: SBI Card PRIME',
           'Limit: ₹10L (subject to approval)',
           'Approval: 3-5 business days'
         ],
@@ -1368,7 +1368,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
 
     setIsThinking(true);
     await addThinkingSteps([
-      '🏦 Creating your Kotak811 account...',
+      '🏦 Creating your SBI account...',
       '💳 Generating virtual debit card...',
       '🔐 Setting up UPI...',
       '✉️ Preparing account details...',
@@ -1388,15 +1388,15 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
     setMessages(prev => [...prev, {
       type: 'success',
       data: {
-        title: '🎉 Your Kotak811 Account is Live!',
+        title: '🎉 Your SBI Account is Live!',
         accountNumber: accountNumber,
         details: [
           `Account Number: ${accountNumber}`,
-          'IFSC Code: KKBK0000001',
+          'IFSC Code: SBIN0000001',
           'Branch: MG Road, Bangalore',
           'Account Type: Savings Account',
           `Virtual Card: ${virtualCardNumber.slice(0, 4)} XXXX XXXX ${virtualCardNumber.slice(-4)}`,
-          'UPI ID: rahul@kotak811',
+          'UPI ID: rahul@oksbi',
           'Min Balance: ₹10,000 (MAB)',
           'Welcome Bonus: ₹500 on first txn'
         ],
@@ -1511,7 +1511,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
       data: {
         fields: [
           { label: 'Card Number', value: `${virtualCardNumber.slice(0, 4)} XXXX XXXX ${virtualCardNumber.slice(-4)}`, icon: '💳', verified: true },
-          { label: 'Card Type', value: 'Kotak811 Visa Debit', icon: '💎', verified: true },
+          { label: 'Card Type', value: 'SBI Visa Debit', icon: '💎', verified: true },
           { label: 'Valid Until', value: '12/2028', icon: '📅', verified: true },
           { label: 'Last 4 Digits', value: virtualCardNumber.slice(-4), icon: '🔢', verified: true }
         ]
@@ -1733,39 +1733,39 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         highlight: 'Special offers for new customers',
         cardOptions: [
           {
-            name: 'Kotak811 811 Super Credit Card',
-            limit: '₹5L limit',
-            fee: '₹500/year (1st year free)',
+            name: 'SBI Card SimplySAVE',
+            limit: '₹3L limit',
+            fee: '₹499/year (waived on milestone spends)',
             benefits: [
-              '5% cashback on Amazon, Flipkart',
-              '2.5% cashback on all other spends',
-              '500 reward points on joining',
+              'Reward points on everyday spends',
+              'Dining, grocery & departmental store rewards',
               'Fuel surcharge waiver',
-              'Complimentary airport lounge access (2/year)'
+              'Easy statement & controls via app',
+              'Contactless payments'
             ]
           },
           {
-            name: 'Kotak811 Royale Signature Credit Card',
+            name: 'SBI Card PRIME',
             limit: '₹8L limit',
-            fee: '₹1,500/year (waived on ₹2L spends)',
+            fee: '₹2,999/year (premium)',
             benefits: [
-              '4 reward points per ₹150 spent',
-              'Unlimited domestic lounge access',
-              'International lounge access (4/year)',
-              'Complimentary movie tickets (1/month)',
-              '₹2,500 welcome voucher'
+              'Milestone benefits and reward points',
+              'Domestic lounge access',
+              'Welcome voucher on activation',
+              'Dining and lifestyle offers',
+              'Fuel surcharge waiver'
             ]
           },
           {
-            name: 'Kotak811 White Reserve Credit Card',
+            name: 'SBI Card ELITE',
             limit: '₹10L limit',
-            fee: '₹5,000/year (Super premium)',
+            fee: '₹4,999/year (super premium)',
             benefits: [
-              '10X rewards on travel & dining',
-              'Unlimited lounge access worldwide',
-              'Concierge service 24/7',
-              'Golf privileges at 100+ courses',
-              '₹5,000 Taj voucher on joining'
+              'Premium lifestyle benefits',
+              'Enhanced reward earning',
+              'Travel and concierge-style perks',
+              'Dining and entertainment offers',
+              'International usage controls'
             ]
           }
         ],
@@ -1953,39 +1953,39 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         highlight: 'Special offers for you',
         cardOptions: [
           {
-            name: 'Kotak811 811 Super Credit Card',
-            limit: '₹5L limit',
-            fee: '₹500/year (1st year free)',
+            name: 'SBI Card SimplySAVE',
+            limit: '₹3L limit',
+            fee: '₹499/year (waived on milestone spends)',
             benefits: [
-              '5% cashback on Amazon, Flipkart',
-              '2.5% cashback on all other spends',
-              '500 reward points on joining',
+              'Reward points on everyday spends',
+              'Dining, grocery & departmental store rewards',
               'Fuel surcharge waiver',
-              'Complimentary airport lounge access (2/year)'
+              'Easy statement & controls via app',
+              'Contactless payments'
             ]
           },
           {
-            name: 'Kotak811 Royale Signature Credit Card',
+            name: 'SBI Card PRIME',
             limit: '₹8L limit',
-            fee: '₹1,500/year (waived on ₹2L spends)',
+            fee: '₹2,999/year (premium)',
             benefits: [
-              '4 reward points per ₹150 spent',
-              'Unlimited domestic lounge access',
-              'International lounge access (4/year)',
-              'Complimentary movie tickets (1/month)',
-              '₹2,500 welcome voucher'
+              'Milestone benefits and reward points',
+              'Domestic lounge access',
+              'Welcome voucher on activation',
+              'Dining and lifestyle offers',
+              'Fuel surcharge waiver'
             ]
           },
           {
-            name: 'Kotak811 White Reserve Credit Card',
+            name: 'SBI Card ELITE',
             limit: '₹10L limit',
-            fee: '₹5,000/year (Super premium)',
+            fee: '₹4,999/year (super premium)',
             benefits: [
-              '10X rewards on travel & dining',
-              'Unlimited lounge access worldwide',
-              'Concierge service 24/7',
-              'Golf privileges at 100+ courses',
-              '₹5,000 Taj voucher on joining'
+              'Premium lifestyle benefits',
+              'Enhanced reward earning',
+              'Travel and concierge-style perks',
+              'Dining and entertainment offers',
+              'International usage controls'
             ]
           }
         ],
@@ -2019,12 +2019,12 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
         title: 'Set up Autopay for monthly bill',
         subtitle: 'Avoid late fees by auto-debiting your credit card bill every month',
         items: [
-          { label: 'Recommended', value: 'Kotak811 Salary Account Autopay' },
+          { label: 'Recommended', value: 'SBI Salary Account Autopay' },
           { label: 'Alternative', value: 'UPI Autopay (e-mandate)' }
         ]
       },
       actions: [
-        { label: 'Use Kotak811 Salary Account', action: 'setup-autopay-salary-account', variant: 'secondary' },
+        { label: 'Use SBI Salary Account', action: 'setup-autopay-salary-account', variant: 'secondary' },
         { label: 'Use UPI Autopay', action: 'setup-autopay-upi', variant: 'ghost' }
       ],
       timestamp: Date.now()
@@ -2034,7 +2034,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
   const handleSetupAutopay = async (method: 'salary-account' | 'upi') => {
     setMessages(prev => [...prev, {
       type: 'user',
-      text: method === 'salary-account' ? 'Use Kotak811 Salary Account for autopay' : 'Use UPI Autopay',
+      text: method === 'salary-account' ? 'Use SBI Salary Account for autopay' : 'Use UPI Autopay',
       timestamp: Date.now()
     }]);
 
@@ -2066,7 +2066,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
       data: {
         title: 'Submit Credit Card Application',
         fields: [
-          { label: 'Autopay Method', value: method === 'salary-account' ? 'Kotak811 Salary Account' : 'UPI Autopay', verified: true },
+          { label: 'Autopay Method', value: method === 'salary-account' ? 'SBI Salary Account' : 'UPI Autopay', verified: true },
           { label: 'Statement Preference', value: 'Email', verified: true },
           { label: 'Delivery Address', value: userData.address, verified: true },
         ],
@@ -2240,8 +2240,8 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                   <div className="flex items-center justify-center h-full">
                     <div className="text-center max-w-2xl px-6">
                       <div className="flex flex-col items-center mb-4">
-                        <div className="w-12 h-12 rounded-full bg-[#ff0049]/10 flex items-center justify-center mb-2">
-                          <Bot className="w-6 h-6 text-[#ff0049]" />
+                        <div className="w-12 h-12 rounded-full bg-[rgb(var(--brand-from-rgb)/0.10)] flex items-center justify-center mb-2">
+                          <Bot className="w-6 h-6 text-[var(--brand-from)]" />
                         </div>
                         <h3 className="text-2xl font-bold text-gray-900 dark:text-white leading-tight">
                           FinAgent
@@ -2258,9 +2258,9 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                             whileHover={{ y: -1 }}
                             whileTap={{ scale: 0.98 }}
                             transition={{ type: 'spring', stiffness: 420, damping: 28 }}
-                            className="group flex w-full items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 text-sm disabled:opacity-50 hover:border-[#ff0049]/60 dark:hover:border-[#ff0049]/60 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#ff0049]"
+                            className="group flex w-full items-center gap-2 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 text-sm disabled:opacity-50 hover:border-[rgb(var(--brand-from-rgb)/0.60)] dark:hover:border-[rgb(var(--brand-from-rgb)/0.60)] hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--brand-from)]"
                           >
-                            <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-[#ff0049]/10 text-[#ff0049] flex-shrink-0">
+                            <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-[rgb(var(--brand-from-rgb)/0.10)] text-[var(--brand-from)] flex-shrink-0">
                               {template.id === 'bank-account' && <Building2 className="w-3.5 h-3.5" />}
                               {template.id === 'personal-loan' && <Banknote className="w-3.5 h-3.5" />}
                               {template.id === 'credit-card' && <CreditCard className="w-3.5 h-3.5" />}
@@ -2273,11 +2273,11 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                               </span>
                             </div>
                             {template.id === 'bank-account' && (
-                              <span className="ml-1.5 text-[10px] font-semibold text-[#ff0049] bg-[#ff0049]/10 dark:bg-[#ff0049]/20 rounded-full px-1.5 py-0.5 whitespace-nowrap">
+                              <span className="ml-1.5 text-[10px] font-semibold text-[var(--brand-from)] bg-[rgb(var(--brand-from-rgb)/0.10)] dark:bg-[rgb(var(--brand-from-rgb)/0.20)] rounded-full px-1.5 py-0.5 whitespace-nowrap">
                                 in 5 minutes
                               </span>
                             )}
-                            <svg className="w-3 h-3 text-[#ff0049] opacity-0 group-hover:opacity-100 transition-all translate-x-0 group-hover:translate-x-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg className="w-3 h-3 text-[var(--brand-from)] opacity-0 group-hover:opacity-100 transition-all translate-x-0 group-hover:translate-x-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                             </svg>
                           </motion.button>
@@ -2299,13 +2299,13 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
 
                         {msg.type === 'thinking' && msg.steps && (
                           <div className="flex justify-start">
-                            <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#ff0049]/5 to-[#ff0049]/10 dark:from-[#ff0049]/20 dark:to-[#ff0049]/40 rounded-full px-4 py-2 shadow-sm ring-1 ring-[#ff0049]/40 dark:ring-[#ff0049]/40">
+                            <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[rgb(var(--brand-from-rgb)/0.08)] to-[rgb(var(--brand-to-rgb)/0.10)] dark:from-[rgb(var(--brand-from-rgb)/0.22)] dark:to-[rgb(var(--brand-to-rgb)/0.28)] rounded-full px-4 py-2 shadow-sm ring-1 ring-[rgb(var(--brand-from-rgb)/0.35)] dark:ring-[rgb(var(--brand-from-rgb)/0.45)]">
                               <div className="flex space-x-1">
-                                <div className="w-1.5 h-1.5 bg-[#ff0049] rounded-full animate-bounce"></div>
-                                <div className="w-1.5 h-1.5 bg-[#ff0049] rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
-                                <div className="w-1.5 h-1.5 bg-[#ff0049] rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
+                                <div className="w-1.5 h-1.5 bg-[var(--brand-from)] rounded-full animate-bounce"></div>
+                                <div className="w-1.5 h-1.5 bg-[var(--brand-from)] rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
+                                <div className="w-1.5 h-1.5 bg-[var(--brand-from)] rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
                               </div>
-                              <span className="text-xs font-medium text-[#ff0049]">{formatText(msg.steps[msg.steps.length - 1])}</span>
+                              <span className="text-xs font-medium text-[var(--brand-from)]">{formatText(msg.steps[msg.steps.length - 1])}</span>
                             </div>
                           </div>
                         )}
@@ -2314,7 +2314,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                           <div className="flex justify-start">
                             <div className="max-w-[75%] bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-750 rounded-2xl px-4 py-2.5 shadow-md ring-1 ring-blue-100/60 dark:ring-gray-700/60">
                               <div className="flex items-start space-x-2">
-                                <div className="w-6 h-6 bg-[#ff0049] rounded-md flex items-center justify-center flex-shrink-0">
+                                <div className="w-6 h-6 bg-[linear-gradient(64.89deg,_var(--brand-from)_9.33%,_var(--brand-to)_83.6%)] rounded-md flex items-center justify-center flex-shrink-0">
                                   <Bot className="w-3.5 h-3.5 text-white" />
                                 </div>
                                 <p className="text-sm text-gray-800 dark:text-gray-200 leading-relaxed whitespace-pre-line pt-0.5">{formatText(msg.text)}</p>
@@ -2347,7 +2347,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                                           </div>
                                         </div>
                                         {field.verified && (
-                                          <Badge className="bg-[#ff0049]/10 text-[#ff0049] dark:bg-[#ff0049]/20 dark:text-[#ff0049]">✓</Badge>
+                                          <Badge className="bg-[rgb(var(--brand-from-rgb)/0.10)] text-[var(--brand-from)] dark:bg-[rgb(var(--brand-from-rgb)/0.20)] dark:text-[var(--brand-from)]">✓</Badge>
                                         )}
                                         {field.editable && (
                                           <button className="text-xs text-blue-600 dark:text-blue-400 hover:underline">Edit</button>
@@ -2807,7 +2807,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                           <div className="flex justify-start">
                             <div className="max-w-[80%] w-full">
                               <Card className="border border-green-200 dark:border-green-800 shadow-sm overflow-hidden animate-scaleIn rounded-lg">
-                                <div className="bg-[#ff0049] p-4">
+                                <div className="bg-[linear-gradient(64.89deg,_var(--brand-from)_9.33%,_var(--brand-to)_83.6%)] p-4">
                                   <div className="flex items-center space-x-3">
                                     <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
                                       <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -2829,7 +2829,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                                     <div className="grid grid-cols-1 gap-2 mb-3">
                                       {msg.data.details.slice(0, 4).map((detail: string, i: number) => (
                                         <div key={i} className="flex items-start space-x-2 text-xs">
-                                          <span className="text-[#ff0049] mt-0.5">•</span>
+                                          <span className="text-[var(--brand-from)] mt-0.5">•</span>
                                           <span className="text-gray-700 dark:text-gray-300">{formatText(detail)}</span>
                                         </div>
                                       ))}
@@ -2881,7 +2881,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                     id="send-btn"
                     onClick={handleSend} 
                     disabled={!inputValue.trim() || isThinking}
-                    className="h-10 px-4 bg-[#222222] hover:bg-black text-white"
+                    className="h-10 px-4"
                   >
                     {isThinking ? (
                       <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
@@ -2911,7 +2911,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                     {activeJourney && (
                       <Card className="p-4 bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 ring-1 ring-blue-100/60 dark:ring-blue-800/60 rounded-lg animate-fadeIn">
                         <div className="flex items-start space-x-3">
-                          <div className="w-8 h-8 bg-[#ff0049] rounded-lg flex items-center justify-center flex-shrink-0">
+                          <div className="w-8 h-8 bg-[linear-gradient(64.89deg,_var(--brand-from)_9.33%,_var(--brand-to)_83.6%)] rounded-lg flex items-center justify-center flex-shrink-0">
                             <div className="w-3 h-3 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
                           </div>
                           <div className="flex-1 min-w-0">
@@ -2933,7 +2933,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                         <div key={idx} className="flex items-start space-x-3">
                           <div className="flex-shrink-0 mt-0.5">
                             {step.status === 'completed' ? (
-                              <div className="w-5 h-5 bg-[#ff0049] rounded-full flex items-center justify-center">
+                              <div className="w-5 h-5 bg-[var(--brand-from)] rounded-full flex items-center justify-center">
                                 <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                                 </svg>
@@ -2948,7 +2948,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                           </div>
                           <div className="flex-1 min-w-0">
                             <p className={`text-xs font-medium ${
-                              step.status === 'completed' ? 'text-[#ff0049] dark:text-[#ff0049]' :
+                              step.status === 'completed' ? 'text-[var(--brand-from)] dark:text-[var(--brand-from)]' :
                               step.status === 'in-progress' ? 'text-blue-700 dark:text-blue-400' :
                               'text-gray-500 dark:text-gray-500'
                             }`}>
@@ -2970,7 +2970,7 @@ export const Agent: React.FC<AgentProps> = ({ onLogout, onNavigate }) => {
                 {messages.filter(m => m.type === 'success').map((msg, idx) => (
                   <Card key={idx} className="p-4 bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20 ring-1 ring-green-200/60 dark:ring-green-800/60 rounded-lg animate-fadeIn">
                     <div className="flex items-start space-x-3">
-                      <div className="w-8 h-8 bg-[#ff0049] rounded-lg flex items-center justify-center flex-shrink-0">
+                      <div className="w-8 h-8 bg-[linear-gradient(64.89deg,_var(--brand-from)_9.33%,_var(--brand-to)_83.6%)] rounded-lg flex items-center justify-center flex-shrink-0">
                         <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
                         </svg>
